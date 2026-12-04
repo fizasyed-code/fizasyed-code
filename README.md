@@ -6,7 +6,7 @@
 - 📫 How to reach me: fizasyed@yu.ac.kr
 - 😄 Pronouns: She
 - ⚡ Fun fact: I once built a model that could draw a perfect circle, inspired by my fascination with precision and geometry!
-- My recent work includes Dyna-ViT (CVPR 2026) and SafeDrive (CVPR 2026 WAD)
+- My recent work includes Dyna-ViT (CVPR 2026), SafeDrive (CVPR 2026 WAD) and Domain Generalization (AAAI 2027)
 
 
 <!---
