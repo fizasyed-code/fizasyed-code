@@ -2,7 +2,7 @@
 
 **Computer vision · Efficient models · Robust perception · Explainable AI**
 
-[Portfolio](https://syeda-fiza-rubab-research.castchoi.chatgpt.site/) · [CV](https://syeda-fiza-rubab-research.castchoi.chatgpt.site/assets/Syeda_Fiza_Rubab_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en) · [Email](mailto:fizasyed@yu.ac.kr) · [ResearchGate](https://www.researchgate.net/profile/Syeda-Fiza-Rubab)
+[Portfolio](https://fizasyed-code.github.io/) · [CV](https://fizasyed-code.github.io/assets/Syeda_Fiza_Rubab_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en) · [Email](mailto:fizasyed@yu.ac.kr) · [ResearchGate](https://www.researchgate.net/profile/Syeda-Fiza-Rubab)
 
 I study how visual perception models can use computation efficiently, remain reliable under changing conditions, and provide meaningful explanations of their predictions.
 
