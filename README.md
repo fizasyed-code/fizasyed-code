@@ -1,4 +1,4 @@
-👋 Hi, I’m Fizasyed, a Computer Vision Researcher specializing in autonomous systems.
+👋 Hi, I’m Dr. Syeda Fiza Rubab, PhD of Information and communication Engineering (AI), Computer Vision Researcher specializing in autonomous systems.
 
 - 👀 I’m interested in AI, Computer Vision, LLM
 - 🌱 Actively researching explainable AI, reasoning drift in vision models, and sustainable computing.
