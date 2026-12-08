@@ -2,7 +2,7 @@
 
 **Computer vision · Efficient models · Robust perception · Explainable AI**
 
-[Portfolio](https://fizasyed-code.github.io/) · [CV](https://fizasyed-code.github.io/assets/Syeda_Fiza_Rubab_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en) · [Email](mailto:fizasyed@yu.ac.kr) · [ResearchGate](https://www.researchgate.net/profile/Syeda-Fiza-Rubab)
+[Portfolio](https://fizasyed-code.github.io/) · [CV](https://fizasyed-code.github.io/assets/Syeda_Fiza_Rubab_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=yjZpZX4AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/fizza-syed/) · [ResearchGate](https://www.researchgate.net/profile/Syeda-Fiza-Rubab) · [Email](mailto:fizasyed@yu.ac.kr)
 
 I study how visual perception models can use computation efficiently, remain reliable under changing conditions, and provide meaningful explanations of their predictions.
 
@@ -19,7 +19,8 @@ I am a Ph.D. candidate in Information and Communication Engineering at **Yeungna
 ## Selected publications and accepted papers
 
 - **Strong Baselines Expose Augmentation Leakage in Single-Domain Generalized Object Detection**  
-  **AAAI 2027, Main Technical Track** · Co-first author · **Accepted; not yet published.**
+  **AAAI 2027, Main Technical Track** · Co-first author · **Accepted; not yet published.**  
+  [Poster](https://fizasyed-code.github.io/assets/AAAI2027_SDG_Poster.pdf)
 
 - **Dyna-ViT: Parameter-Free Pre-Encoder Token Pruning for Efficient Vision Transformers**  
   **CVPR Findings 2026** · First author  
